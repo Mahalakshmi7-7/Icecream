@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Payment • Ice Cream Haven</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <a href="index.html" class="brand">
+        <div class="logo"><span>💳</span></div>
+        <span>Payment</span>
+      </a>
+      <nav class="menu">
+        <a href="index.html">Home</a>
+        <a href="cart.html">Cart</a>
+        <a href="payment.html">Payment</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" class="cta">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container section center">
+    <h2 class="h2">Enter Payment Details</h2>
+    <form id="paymentForm" class="mxl" autocomplete="off">
+      <div class="stack">
+        <label for="name">Name on Card</label>
+        <input id="name" required placeholder>
+      </div>
+      <div class="stack">
+        <label for="card">Card Number</label>
+        <input id="card" maxlength="19" inputmode="numeric" placeholder required>
+      </div>
+      <div class="stack">
+        <label for="exp">Expiry</label>
+        <input id="exp"  maxlength="5" required>
+      </div>
+      <div class="stack">
+        <label for="cvv">CVV</label>
+        <input id="cvv" type maxlength="4" required>
+      </div>
+      <button class="btn">Pay Now</button>
+    </form>
+
+    <p id="success" class="mt" style="display:none; font-weight:800;">✅ Payment successful! Thank you for your order 💖</p>
+  </main>
+
+  <footer class="footer">Payments are simulated for demo.</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your Cart • Ice Cream Haven</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <a href="index.html" class="brand">
+        <div class="logo"><span>🛒</span></div>
+        <span>Your Cart</span>
+      </a>
+      <nav class="menu">
+        <a href="index.html">Home</a>
+        <a href="cart.html">Cart</a>
+        <a href="payment.html">Payment</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" class="cta">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container section">
+    <h2 class="h2">Selected Flavor</h2>
+    <div id="cartList" class="cart-list"></div>
+
+    <div class="stack mt">
+      <div>Subtotal: <span class="total">₹<span id="subtotal">0</span></span></div>
+      <button class="btn mxl" id="payBtn">Proceed to Payment</button>
+    </div>
+  </main>
+
+  <footer class="footer">Still thinking? New day, new scoop 🤍</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

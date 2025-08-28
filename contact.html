@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact • Ice Cream Haven</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- EmailJS SDK -->
+  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+  <script>
+        (function(){ emailjs.init('ZPdQKGGrX1qcicRUk'); })();
+  </script>
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <a href="index.html" class="brand">
+        <div class="logo"><span>📮</span></div>
+        <span>Contact Us</span>
+      </a>
+      <nav class="menu">
+        <a href="index.html">Home</a>
+        <a href="cart.html">Cart</a>
+        <a href="payment.html">Payment</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" class="cta">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container section center">
+    <h2 class="h2">We’d love to hear from you!</h2>
+    <p class="mt">Your message lands straight in our inbox. We’ll reply from <strong>spicypie780@gmail.com</strong></p>
+
+    <form id="contactForm" class="mxl">
+      <div class="stack">
+        <label for="from_name">Your Name</label>
+        <input id="from_name" name="from_name" placeholder="Your name" required>
+      </div>
+      <div class="stack">
+        <label for="from_email">Your Email</label>
+        <input id="from_email" name="from_email" type="email" placeholder="you@example.com" required>
+      </div>
+      <div class="stack">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" placeholder="What’s on your mind?" required></textarea>
+      </div>
+      <button class="btn">Send Message</button>
+    </form>
+
+    <p id="contactStatus" class="mt" style="display:none; font-weight:700;">✅ Message sent! Check your inbox 💌</p>
+  </main>
+
+  <footer class="footer">Powered by Frozio scoops</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
